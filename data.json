@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "account": "admin",
+      "name": "管理员",
+      "pin": "0000",
+      "role": "admin",
+      "active": true
+    },
+    {
+      "id": "u1",
+      "account": "nurse01",
+      "name": "护理员一",
+      "pin": "1111",
+      "role": "caregiver",
+      "active": true
+    },
+    {
+      "id": "u2",
+      "account": "nurse02",
+      "name": "护理员二",
+      "pin": "2222",
+      "role": "caregiver",
+      "active": true
+    },
+    {
+      "id": "u3",
+      "account": "nurse03",
+      "name": "护理员三",
+      "pin": "3333",
+      "role": "caregiver",
+      "active": true
+    },
+    {
+      "id": "u4",
+      "account": "nurse04",
+      "name": "护理员四",
+      "pin": "4444",
+      "role": "caregiver",
+      "active": true
+    }
+  ],
+  "shifts": [],
+  "swaps": [],
+  "repayments": []
+}
